@@ -1,10 +1,4 @@
-
-   ____                      ____ _     ___    ____          _
-  / __ \____  ___  ____     / ___| |   |_ _|  / ___|___   __| | _____  __
- / / / / __ \/ _ \/ __ \   | |   | |    | |  | |   / _ \ / _` |/ _ \ \/ /
-/ /_/ / /_/ /  __/ / / /   | |___| |___ | |  | |__| (_) | (_| |  __/>  <
-\____/ .___/\___/_/ /_/     \____|_____|___|  \____\___/ \__,_|\___/_/\_\
-    /_/
+# open-cli-codex
 ```
 
 **`fw.py`** is a stdlib-only Python CLI coding agent supporting 12 AI providers, an agentic tool-calling loop, SQLite sessions, MCP, and per-session sandboxing. The project is owned by **Trần Tuấn Phi**.
@@ -65,5 +59,3 @@ python fw.py
 
 **Author:** Trần Tuấn Phi · **Email:** phihhhhhhhhhh@gmail.com · All source code, system prompts, and prompt engineering patterns are the author's exclusive intellectual property. See the *License* section in the README for full terms.
 ```
-
-Lưu trang **Home** lại rồi nhắn em, em đưa tiếp bản tiếng Anh của **Installation**.
